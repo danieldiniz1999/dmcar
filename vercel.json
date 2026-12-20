@@ -1,4 +1,6 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "tanstack-start"
+  "framework": null,
+  "installCommand": "echo sem instalacao",
+  "buildCommand": "cd arenabeachuniao && bash build.sh",
+  "outputDirectory": "arenabeachuniao/dist"
 }
