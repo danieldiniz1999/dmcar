@@ -36,7 +36,7 @@ import carSuv from "@/assets/car-suv.webp";
 import carHatch from "@/assets/car-hatch.webp";
 import italoFoto from "@/assets/italo.jpg";
 import wallysonFoto from "@/assets/wallyson.jpg";
-import keslleyFoto from "@/assets/keslley.jpg";
+import adailsonFoto from "@/assets/adailson.jpg";
 
 type CarRow = Database["public"]["Tables"]["cars"]["Row"];
 
@@ -91,8 +91,8 @@ const WA_ITALO =
   "https://wa.me/5585989154419?text=Ol%C3%A1%20%C3%8Dtalo%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
 const WA_WALLYSON =
   "https://wa.me/5585989338918?text=Ol%C3%A1%20Wallyson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
-const WA_KESLLEY =
-  "https://wa.me/5585989293760?text=Ol%C3%A1%20Keslley%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
+const WA_ADAILSON =
+  "https://wa.me/5585989293760?text=Ol%C3%A1%20Adailson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
 
 function HomePage() {
   return (
@@ -697,10 +697,10 @@ function Consultores() {
       pos: "center 20%",
     },
     {
-      nome: "Keslley",
-      link: WA_KESLLEY as string | null,
-      foto: keslleyFoto,
-      pos: "center 12%",
+      nome: "Adailson",
+      link: WA_ADAILSON as string | null,
+      foto: adailsonFoto,
+      pos: "center 38%",
     },
   ];
   return (
@@ -907,13 +907,13 @@ function Depoimentos() {
 
 const unidades = [
   {
-    tag: "LOJA 01",
+    tag: "GERENTE COMERCIAL",
     icon: MapPin,
     end: "Av. Mister Hull, 4971 — Antônio Bezerra, Fortaleza/CE · CEP 60356-675",
     tel: "(85) 98884-9957",
     hora: "Seg–Sex 8h–18h · Sáb 8h–13h · Dom Fechado",
     maps: "https://www.google.com/maps/search/?api=1&query=Av.+Mister+Hull+4971+Antonio+Bezerra+Fortaleza",
-    wa: "https://wa.me/5585988849957?text=Ol%C3%A1%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20falar%20com%20a%20Loja%201%21",
+    wa: "https://wa.me/5585988849957?text=Ol%C3%A1%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20falar%20com%20o%20Gerente%20Comercial%21",
     waLabel: "Falar pelo WhatsApp",
   },
   {

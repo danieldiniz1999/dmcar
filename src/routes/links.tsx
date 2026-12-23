@@ -3,7 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { ArrowRight, Instagram, Globe, CarFront } from "lucide-react";
 import { Logo } from "@/components/dmcar/Logo";
-import keslleyFoto from "@/assets/keslley.jpg";
+import adailsonFoto from "@/assets/adailson.jpg";
 import italoFoto from "@/assets/italo.jpg";
 import wallysonFoto from "@/assets/wallyson.jpg";
 
@@ -70,14 +70,14 @@ const items: LinkItem[] = [
     photoPos: "center 20%",
   },
   {
-    label: "Consultor Keslley",
+    label: "Consultor Adailson",
     sub: "WhatsApp",
-    href: "https://wa.me/5585989293760?text=Ol%C3%A1%20Keslley%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21",
+    href: "https://wa.me/5585989293760?text=Ol%C3%A1%20Adailson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21",
     primary: true,
     icon: WhatsAppIcon,
     external: true,
-    photo: keslleyFoto,
-    photoPos: "center 12%",
+    photo: adailsonFoto,
+    photoPos: "center 38%",
   },
   {
     label: "Compra e Avaliação de Carros",
@@ -95,9 +95,9 @@ const items: LinkItem[] = [
     external: true,
   },
   {
-    label: "WhatsApp — Loja 1",
+    label: "WhatsApp — Gerente Comercial",
     sub: "Av. Mister Hull, 4971",
-    href: "https://wa.me/5585988849957?text=Ol%C3%A1%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20falar%20com%20a%20Loja%201%21",
+    href: "https://wa.me/5585988849957?text=Ol%C3%A1%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20falar%20com%20o%20Gerente%20Comercial%21",
     icon: WhatsAppIcon,
     external: true,
   },
