@@ -39,6 +39,7 @@ type LinkItem = {
   external?: boolean;
   photo?: string;
   photoPos?: string;
+  hideArrow?: boolean;
 };
 
 const items: LinkItem[] = [
@@ -95,8 +96,8 @@ const items: LinkItem[] = [
     external: true,
   },
   {
-    label: "WhatsApp — Gerente Comercial",
-    sub: "Av. Mister Hull, 4971",
+    label: "Gerente Comercial",
+    hideArrow: true,
     href: "https://wa.me/5585988849957?text=Ol%C3%A1%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20falar%20com%20o%20Gerente%20Comercial%21",
     icon: WhatsAppIcon,
     external: true,
@@ -185,7 +186,7 @@ function LinkButton({ item }: { item: LinkItem }) {
         <div className="font-semibold text-sm">{item.label}</div>
         {item.sub && <div className="text-[11px] opacity-70">{item.sub}</div>}
       </div>
-      <ArrowRight className={arrowCls} />
+      {!item.hideArrow && <ArrowRight className={arrowCls} />}
     </div>
   );
   if (item.external) {
