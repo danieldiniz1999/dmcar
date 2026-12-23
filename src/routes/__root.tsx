@@ -121,7 +121,7 @@ const seoJsonLd = {
       department: [
         {
           "@type": "AutoDealer",
-          name: "DMCAR Veículos Multimarcas — Loja 1",
+          name: "DMCAR Veículos Multimarcas, Gerente Comercial",
           telephone: "+55-85-98884-9957",
           address: {
             "@type": "PostalAddress",
