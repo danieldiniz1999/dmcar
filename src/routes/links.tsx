@@ -3,7 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { ArrowRight, Instagram, Globe, CarFront } from "lucide-react";
 import { Logo } from "@/components/dmcar/Logo";
-import adailsonFoto from "@/assets/adailson.jpg";
+import adaildsonFoto from "@/assets/adaildson.jpg";
 import italoFoto from "@/assets/italo.jpg";
 import wallysonFoto from "@/assets/wallyson.jpg";
 
@@ -70,13 +70,13 @@ const items: LinkItem[] = [
     photoPos: "center 20%",
   },
   {
-    label: "Consultor Adailson",
+    label: "Consultor Adaildson",
     sub: "WhatsApp",
-    href: "https://wa.me/5585989293760?text=Ol%C3%A1%20Adailson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21",
+    href: "https://wa.me/5585989293760?text=Ol%C3%A1%20Adaildson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21",
     primary: true,
     icon: WhatsAppIcon,
     external: true,
-    photo: adailsonFoto,
+    photo: adaildsonFoto,
     photoPos: "center 38%",
   },
   {

@@ -36,7 +36,7 @@ import carSuv from "@/assets/car-suv.webp";
 import carHatch from "@/assets/car-hatch.webp";
 import italoFoto from "@/assets/italo.jpg";
 import wallysonFoto from "@/assets/wallyson.jpg";
-import adailsonFoto from "@/assets/adailson.jpg";
+import adaildsonFoto from "@/assets/adaildson.jpg";
 
 type CarRow = Database["public"]["Tables"]["cars"]["Row"];
 
@@ -91,8 +91,8 @@ const WA_ITALO =
   "https://wa.me/5585989154419?text=Ol%C3%A1%20%C3%8Dtalo%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
 const WA_WALLYSON =
   "https://wa.me/5585989338918?text=Ol%C3%A1%20Wallyson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
-const WA_ADAILSON =
-  "https://wa.me/5585989293760?text=Ol%C3%A1%20Adailson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
+const WA_ADAILDSON =
+  "https://wa.me/5585989293760?text=Ol%C3%A1%20Adaildson%2C%20venho%20pelo%20link%20do%20site%20da%20DMCAR%20e%20gostaria%20de%20conhecer%20os%20ve%C3%ADculos%20dispon%C3%ADveis%21";
 
 function HomePage() {
   return (
@@ -697,9 +697,9 @@ function Consultores() {
       pos: "center 20%",
     },
     {
-      nome: "Adailson",
-      link: WA_ADAILSON as string | null,
-      foto: adailsonFoto,
+      nome: "Adaildson",
+      link: WA_ADAILDSON as string | null,
+      foto: adaildsonFoto,
       pos: "center 38%",
     },
   ];
